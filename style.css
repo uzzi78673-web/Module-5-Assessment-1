@@ -92,7 +92,22 @@ a{
   height: 300px;
 }
 
+/* *************************************************************** */
+/* Page                                                            */
+/* *************************************************************** */
 
+#page{
+  min-height: 400px;
+  padding: 20px;
+}
+
+#page h2{
+  margin-bottom: 12px;
+  text-transform: uppercase;
+  font-weight: 400;
+  font-size: 18pxcolor: #16a085;
+}
+  
   
   
 
