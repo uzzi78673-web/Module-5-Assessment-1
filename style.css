@@ -1,0 +1,18 @@
+body{
+  margin: 0;
+  padding: 0;
+  background-color: #ffffff;
+  font-family: 'Raleway' , sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  color: #363636;
+}
+
+p{
+  line-height: 190%;
+}
+
+a{
+  text-decoration: none;
+  color: teal;
+}
