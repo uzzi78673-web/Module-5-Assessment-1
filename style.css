@@ -58,4 +58,28 @@ a{
   background-color: #1abc9c;
 }
 
+/* *************************************************************** */
+/* Header                                                          */
+/* *************************************************************** */
+
+#header{
+  padding: 60px 0 40px;
+  background-color: #333333;
+  text-align: center;
+}
+
+#header h1{
+  letter-spacing; 0.1em;
+  font-size: 44px;
+  olor; #ffffff;
+}
+
+#header p{
+  letter-spacing: 0.1em;
+  color: #ffffff;
+}
+  
+  
+
+
   
