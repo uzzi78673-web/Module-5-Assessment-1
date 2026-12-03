@@ -28,5 +28,27 @@ a{
   list-style-type: none;
   text-align: center;
 }
+
+#menu li{
+  display: inline-block;
+}
+
+#menu a{
+  letter-spacing: 1px;
+  text-decoration: none;
+  text-align: center;
+  text-transform: uppercase;
+  font-size: 16px;
+  line-height: 100px;
+  color: #ffffff;
+
+  padding; 0 40px;
+  border: none;
+  display: block;
+}
+
+#menu a:hover{
+  background-color: #1abc9c;
+}
+
   
-  t
