@@ -107,7 +107,21 @@ a{
   font-weight: 400;
   font-size: 18pxcolor: #16a085;
 }
-  
+
+/* Content */
+
+#content{
+  float: left;
+  width: 70%;
+}
+
+/* SIDEBAR /*
+
+#sidebar{
+  float: right;
+  width: 25%;
+}
+
   
   
 
